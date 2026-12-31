@@ -147,6 +147,25 @@ https://hub.docker.com/r/himanshu25kashyap/flask-cicd-app
 - Cloud deployment
 - Prometheus and Grafana monitoring
 
+## Project Screenshots
+
+### 1. Running Flask Application
+
+![Running Application](application.png)
+
+### 2. Successful CI/CD Pipeline
+
+![CI/CD Pipeline](pipeline.png)
+
+### 3. GitHub Actions Workflow History
+
+![Workflow History](pipeline-history.png)
+
+### 4. Docker Hub Published Image
+
+![Docker Hub Image](dockerhub.png)
+
+
 ## Author
 
 **Himanshu Kashyap**
